@@ -27,7 +27,8 @@
 
 * p.102 (Table 11): The weight for the 'Northern zone' should be 0.125 instead of 0.1
 
-* p.103 (Figure 65): Per the weight change in the previous item and latitude values being reversed, figure needs to be updated to PCMAC/NSHMP/FINAL_IP-052282Documentation/FinalFIGS fig65v2.ai.
+* p.103 (Figure 65): Per the weight change in the previous item and latitude values being reversed, figure needs to be updated to (PCMAC/NSHMP/FINAL_IP-052282Documentation/FinalFIGS fig65v2.ai):
+  ![](https://cloud.githubusercontent.com/assets/2379604/11312486/9bf7300a-8f93-11e5-9c5f-ce8e443af2f7.jpg)
 
 #### Ground Motion Models
 
