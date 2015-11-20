@@ -1,0 +1,30 @@
+* p.19 (Figure 13): Adaptive smoothing should have 0.4 wieght, fixed [kernel] 0.6 weight. Smoothing terminology should also be consistent with text and Figure 34 (CEUS); pick one or the other.
+
+* p.26 (Table 2): The column headers should read Zone, Mw>=4.7, Mw>=3.7, and Mw>=2.7 (2nd and 4th columns are switched).
+
+* p.27 (Figure 18): Figure caption should read: Maps showing incremental seismicity-rate grids from alternative smoothing methods. A, fixed-correlation-length smoothing method and B, adaptive-correlation-length smoothing method . Scale bar should be labeled 10^a-value.
+
+* p.34 (Figure 23): Earthquake recurrence model branches [500yr | 750yr & 1500yr] should be connected to 500yr box in previous column.
+
+* p.46 (Figure 31): The USGS Meers faultmodel, in both 2008 and 2014, is only represented by a 'characterisitc' of 'full-source' rupture of M<sub>W</sub>=7 with uncertainty. The 'partial-source rupture' should be removed and the weight of the 'full-source rupture' increased to 0.5.
+
+* p.50-51, or p.55-58: Except with discussion of Oregon, no general mention is made of what smoothing methods were used to computs the rate of deep (slab) seismicity sources: Gaussian kernel with a fixed correlation length of 50km. 
+
+* p.51 (Figure 34):
+    - 'earthquakes' instead of 'earthquakies' (3rd column).
+    - Smoothing weights should be 0.4 (nearest-neighbor) nd 0.6 (fixed-distance); terminology should be consistent with Figure 13.
+    - Truncated GR mMax should be 7.5.
+
+* p.54 (Figure 36): Figure caption should read: Maps showing incremental seismicity-rate grids from alternative smoothing methods. A, fixed-correlation-length smoothing method and B, adaptive-correlation-length smoothing method . Scale bar should be labeled 10^a-value.
+
+* p.68: For Model 1, the full-source magnitude value listed for the Salt Lake City segment of the Wasatch Fault source is Mw7.03+/-0.2. The Mw value in the input file [wasatch_slc.noclus.in](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/WUS/faults/wasatch_slc.noclu.in) is listed as Mw7.07+/-0.2.
+
+* p.70: For Model 2, the Mw values listed for the Cottonwood-East Bench fault, a hypothetical tear fault, and the Warm Springs fault are listed as Mw6.9+/-0.2, Mw5.4+/-0.2, and Mw 6.7+/-0.2, respectively. The Mw values in the input file [wasatch_slc.cluster.in](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/WUS/faults/wasatch_slc.cluster.in) for the hypothetical tear fault and the Warm Springs fault are listed as Mw4.2+/-0.2 and Mw6.23+/-0.2, respectively.
+
+* p.103 (Figure 65): Figure needs to be replaced by PCMAC/NSHMP/FINAL_IP-052282Documentation/FinalFIGS fig65v2.ai.
+
+* p.169 (Table 19): 2014 weights listed for AB(03)Global, AB(03)Cascadia, Zhao et al(06), and BCHydro(12) are listed as 0.1667, 0.1667, 0.33, and 0.33, respectively. Input files (e.g. [CAdeep.2014.in](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/WUS/gridded/CAdeep.2014.in)) list the weights as 0.1665, 0.1665, 0.334, and 0.333, respectively.
+
+* p.194 (Figure 140): Figures for 140-B and 140-C are identical.
+
+* p.195 (Figure 141): Figures for 141-B and 141-C are identical.
