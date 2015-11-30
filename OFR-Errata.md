@@ -25,12 +25,21 @@
 
 * p.70: For Model 2, the Mw values listed for the Cottonwood-East Bench fault, a hypothetical tear fault, and the Warm Springs fault are listed as Mw6.9+/-0.2, Mw5.4+/-0.2, and Mw 6.7+/-0.2, respectively. The Mw values in the input file [wasatch_slc.cluster.in](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/WUS/faults/wasatch_slc.cluster.in) for the hypothetical tear fault and the Warm Springs fault are listed as Mw4.2+/-0.2 and Mw6.23+/-0.2, respectively. The input file is correct.
 
+* p.85 (Table 10): Table should include the following rows for the Peter Pird zone in Oregon:
+  | Name | State | 2008 Rate | Bird Rate | Slip Sense | Lengnth | Dip |
+  |------|-------|-----------|-----------|------------|---------|-----|
+  | Grant Butte  | Orgeon | ?? | ?? | Normal      | 9.38  | 50 |
+  | Lacamas Lake | Oregon | ?? | ?? | Strike slip | 23.65 | 90 |
+  | Sandy River  | Oregon | ?? | ?? | Strike slip | 16.60 | 90 |
+
+Grant Butte fault (data ...).
+
 * p.102 (Table 11): The weight for the 'Northern zone' should be 0.125 instead of 0.1
 
 * p.103 (Figure 65): Per the weight change in the previous item and latitude values being reversed, figure needs to be updated to:
   ![](https://cloud.githubusercontent.com/assets/2379604/11312486/9bf7300a-8f93-11e5-9c5f-ce8e443af2f7.jpg)
   *PCMAC/NSHMP/FINAL_IP-052282Documentation/FinalFIGS fig65v2.ai*
-  
+
 #### Ground Motion Models
 
 * p.169 (Table 19): 2014 weights listed for AB(03)Global, AB(03)Cascadia, Zhao et al(06), and BCHydro(12) are listed as 0.1667, 0.1667, 0.33, and 0.33, respectively. Input files (e.g. [CAdeep.2014.in](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/WUS/gridded/CAdeep.2014.in)) list the weights as 0.1665, 0.1665, 0.334, and 0.333, respectively.
