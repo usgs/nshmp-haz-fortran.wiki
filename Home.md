@@ -1,1 +1,1 @@
-Welcome to the nshmp-haz-fortran wiki!
+Most information relevant to the development of the 2014 USGS NSHMP can be found in the [Open-File Report](http://pubs.usgs.gov/of/2014/1091/). The pages hare are provide a record of questions received and corrections noted subsequent to the publication of the open-file. Any corrections requiring modification to code or source models are documented as [issues](../issues?utf8=✓&q=is%3Aissue).
