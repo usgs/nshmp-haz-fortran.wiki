@@ -1,3 +1,5 @@
+#####An unordered list of user questions received after the release of the 2014 model and maps. In many cases, the questions were prompted by inconsistencies or errors in the hazard code or input files. These have been addressed as [issues](../issues?utf8=✓&q=is%3Aissue) with associated corrections.
+
 **Q:** In the grid source input files, there is a reference to the file *meanrjb.bin* located in the
 bin directory. I do not see this file or directory in the GitHub repository?
 
@@ -26,15 +28,13 @@ activity matrix in a 1D vector and write it using "putbuf2" from the iosubs libr
 
 **A:** The comment refers to the soft rock period <=0.024 (40 Hz) distance decay (clamping) that is applied per Gail Atkinson's recommendation. The relevant lines from function _amean11_ in the fortran code are: _if(jf.eq.12.or.jf.eq.11)then, amean = amean -0.3 + 0.15*rl_ (jf is a period index) (Answered by @pmpowers-usgs on 9/9/15)
 
-**Q:** For the fault input files, why are some faults missing from or inconsistently represented across the geodetic and/or geologic models?
+**Q:** For the fault input files in the WUS, why are some faults missing from or inconsistently represented across the geodetic and/or geologic models?
 
-, or inconsistently represented across?geologic and geodetic models do not share the same faults (some faults are missing). For example, the Cheraw fault is only in the Bird and Zeng input files, and it appears to have an effective weight of 0.2 (probability of activity). How are the missing faults considered in the final combining procedure? The combine file shows that all three models are weighted regardless of the missing faults.
-
-**A:** See Issues [#28](../../issues/28), [#29](../../issues/29), [#30](../../issues/30), [#32](../../issues/32), [#34](../../issues/34), and [#40](../../issues/40).
+**A:** See issues [#28](../issues/28), [#29](../issues/29), [#30](../issues/30), [#31](../issues/31), [#32](../issues/32), [#34](../issues/34), and [#40](../issues/40).
 
 **Q:** Apart from normal faulting in which three different branches are considered based on dip value to address epistemic uncertainty, why are there a variety of weights (1.0, 0.5, 0.75, 0.0) for the other senses of slip in WUS fault input files (e.g. [2014WUSbird.char.in](/usgs/nshmp-haz-fortran/blob/master/conf/WUS/faults/2014WUSbird.char.in))?
 
-**A:** In 2008 sources were separated by region and GR vs CH weights were 50/50 in the PacNW and 33/67 in the rest of the WUS. In combining files in the 2014 model (geo vs. geodetic), corrections were made to the CH/GR weights such that after combining results, the original 50/50 or 33/67 weights were preserved; that is where the 0.75, for example, comes from. For some of the faults (e.g. Yaquina), the faults were not supplied to the geodetic modelers (so you see some weights of 0.0). The weights in these instances do not reflect the sense of slip or dip. (Answered by @pmpowers-usgs on 8/24/15)
+**A:** In 2008 sources were separated by region and GR vs CH weights were 50/50 in the PacNW and 33/67 in the rest of the WUS. In combining files in the 2014 model (geo vs. geodetic), corrections were made to the CH/GR weights such that after combining results, the original 50/50 or 33/67 weights were preserved; that is where the 0.75, for example, comes from. For some of the faults (e.g. Yaquina), the faults were not supplied to the geodetic modelers (so you see some weights of 0.0). FOr clarity, faults with a weight of 0.0 in the goedetic models have been removed in issue [#31](../issues/31). The weights in these instances do not reflect the sense of slip or dip. (Answered by @pmpowers-usgs on 8/24/15)
 
 **Q:** How is the fault-rupture model considered for IMW faults? There are different weights in the logic tree based on either partial rupture or full rupture. How are these weights considered in the input and/or combine files?
 
@@ -43,10 +43,6 @@ activity matrix in a 1D vector and write it using "putbuf2" from the iosubs libr
 **Q:** What is the sense of slip for the 1349 Eastern Monitor Range fault zone? In the Geo and Zeng input files (e.g. [2014WUSgeo.char.in](/usgs/nshmp-haz-fortran/blob/master/conf/WUS/faults/2014WUSgeo.char.in) and e.g. [2014WUSzeng.char.in](/usgs/nshmp-haz-fortran/blob/master/conf/WUS/faults/2014WUSzeng.char.in)), it is considered a normal fault with three dips, but it is modeled as strike-slip with a dip of 60 degrees in the Bird model (e.g. [2014WUSbird.char.in](/usgs/nshmp-haz-fortran/blob/master/conf/WUS/faults/2014WUSbird.char.in)). Same with the 871 Turner and Mill Creek faults, which are modeled as reverse, except in the Bird model where it is strike-slip?
 
 **A:** Geodetic modeling generally provides a rake. There are cases where Bird's rake is below the 45 degree cutoff and therefore it is assigned strike-slip, despite the fact that the fault dips significantly. Please follow what the model prescribes. (Answered by @pmpowers-usgs on 8/24/15)
-
-**Q:** There are differences in fault geometries between the WUS geologic (e.g. [2014WUSgeo.char.in](/usgs/nshmp-haz-fortran/blob/master/conf/WUS/faults/2014WUSgeo.char.in)) and geodetic model (e.g. [2014WUSbird.char.in](/usgs/nshmp-haz-fortran/blob/master/conf/WUS/faults/2014WUSbird.char.in)) fault input files (e.g. the 632 Squaw Creek Fault). Most of the differences are minor but is there a reason for some or all of these differences?
-
-**A:** For all faults except the West Valley, the geometries were updated between handing off the traces to the geodetic modelers and finalization of the geologic model. Consider the additional epistemic uncertainty, if you will. The West Valley is simply a truncation at 3 decimal places without rounding; not sure where in the process this occurred but it should not affect hazard significantly. (Answered by @pmpowers-usgs on 8/24/15)
 
 **Q:** Are grid files available in ascii format for both the CEUS and the WUS?
 

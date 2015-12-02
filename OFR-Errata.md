@@ -11,6 +11,7 @@
 * p.46 (Figure 31): The USGS Meers fault model, in both 2008 and 2014, is only represented by a 'characterisitc' of 'full-source' rupture of M<sub>W</sub>=7 with uncertainty. The 'partial-source rupture' should be removed and the weight of the 'full-source rupture' increased to 0.5.
 
 #### Western US
+#####Errors, ommissions, typos, and clarifications for the [2014 NHSMP Open-File Report](http://pubs.usgs.gov/of/2014/1091/)
 
 * p.50-51, or p.55-58: Except in discussion of Oregon, no mention is made of what smoothing methods were used to computs the rate of deep (slab) seismicity sources: Gaussian kernel with a fixed correlation length of 50km. 
 
