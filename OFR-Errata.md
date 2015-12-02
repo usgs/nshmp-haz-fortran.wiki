@@ -1,4 +1,6 @@
-#### Central & Eastern US
+#### Errors, ommissions, typos, and clarifications for the [2014 NHSMP Open-File Report](http://pubs.usgs.gov/of/2014/1091/)
+
+##### Central & Eastern US
 
 * p.19 (Figure 13): Adaptive smoothing should have 0.4 wieght, fixed [kernel] 0.6 weight. Smoothing terminology should also be consistent with text and Figure 34 (CEUS); pick one or the other.
 
@@ -10,8 +12,7 @@
 
 * p.46 (Figure 31): The USGS Meers fault model, in both 2008 and 2014, is only represented by a 'characterisitc' of 'full-source' rupture of M<sub>W</sub>=7 with uncertainty. The 'partial-source rupture' should be removed and the weight of the 'full-source rupture' increased to 0.5.
 
-#### Western US
-#####Errors, ommissions, typos, and clarifications for the [2014 NHSMP Open-File Report](http://pubs.usgs.gov/of/2014/1091/)
+##### Western US
 
 * p.50-51, or p.55-58: Except in discussion of Oregon, no mention is made of what smoothing methods were used to computs the rate of deep (slab) seismicity sources: Gaussian kernel with a fixed correlation length of 50km. 
 
@@ -42,11 +43,11 @@
   ![](https://cloud.githubusercontent.com/assets/2379604/11312486/9bf7300a-8f93-11e5-9c5f-ce8e443af2f7.jpg)
   *PCMAC/NSHMP/FINAL_IP-052282Documentation/FinalFIGS fig65v2.ai*
 
-#### Ground Motion Models
+##### Ground Motion Models
 
 * p.169 (Table 19): 2014 weights listed for AB(03)Global, AB(03)Cascadia, Zhao et al(06), and BCHydro(12) are listed as 0.1667, 0.1667, 0.33, and 0.33, respectively. Input files (e.g. [CAdeep.2014.in](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/WUS/gridded/CAdeep.2014.in)) list the weights as 0.1665, 0.1665, 0.334, and 0.333, respectively.
 
-#### Results
+##### Results
 
 * p.194 (Figure 140): Figures for 140-B and 140-C are identical.
 
