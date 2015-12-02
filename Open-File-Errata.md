@@ -1,5 +1,5 @@
 
-#### [2014 NHSMP Open-File Report](http://pubs.usgs.gov/of/2014/1091/): Errors, ommissions, typos, and clarifications
+#### [2014 NHSMP Open-File Report:](http://pubs.usgs.gov/of/2014/1091/) Errors, ommissions, and clarifications
 
 ##### Central & Eastern US
 
