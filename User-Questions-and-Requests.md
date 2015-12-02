@@ -26,51 +26,11 @@ activity matrix in a 1D vector and write it using "putbuf2" from the iosubs libr
 
 **A:** The comment refers to the soft rock period <=0.024 (40 Hz) distance decay (clamping) that is applied per Gail Atkinson's recommendation. The relevant lines from function _amean11_ in the fortran code are: _if(jf.eq.12.or.jf.eq.11)then, amean = amean -0.3 + 0.15*rl_ (jf is a period index) (Answered by @pmpowers-usgs on 9/9/15)
 
-**Q:** For the fault input files, geologic and geodetic models do not share the same faults (some faults are missing). For example, the Cheraw fault is only in the Bird and Zeng input files, and it appears to have an effective weight of 0.2 (probability of activity). How are the missing faults considered in the final combining procedure? The combine file shows that all three models are weighted regardless of the missing faults.
+**Q:** For the fault input files, why are some faults missing from or inconsistently represented across the geodetic and/or geologic models?
 
-**A:** Regarding discrepancies in fault sources in geologic and geodetic model: The geodetic modelers were given data in Sept of 2012 based on minor modifications of the 2008 source model. Some fault locations changed after that date and a few fault sources were added that they did not consider. 
+, or inconsistently represented across?geologic and geodetic models do not share the same faults (some faults are missing). For example, the Cheraw fault is only in the Bird and Zeng input files, and it appears to have an effective weight of 0.2 (probability of activity). How are the missing faults considered in the final combining procedure? The combine file shows that all three models are weighted regardless of the missing faults.
 
-In addition, the modelers were not given fault sources in Texas:
-900 East Franklin Mountains fault
-902 Campo Grande
-903 Acala fault
-904 Arroyo Diablo fault
-905 Amargosa fault
-906ab Caballo fault
-910 East Sierra Diablo fault
-911 West Delaware Mountains fault zone
-912 East Baylor Mountain - Carizzo Mountain fault
-913 West Eagle Mountains-Red Hills fault
-915 West Indio Mountains fault
-918abcd West Lobo Valley fault zone
-
-There was a group of faults in western Nevada and northern Oregon for which the Bird combined inversion model differed significantly from the geologic rates. We ultimately defined zones and smoothed slip across the zone; this is described on page 85–86 of the OFR. The faults in those zones are:
-1140 Buffalo Valley fault 
-1302 Huntoon Valley fault
-1303 Unnamed faults
-1304 Rattlesnake fault
-1312 Hot Springs fault 
-1316 Faults in Excelsior Mtns
-1320 Benton Spring fault 
-1326 Bettles Well-Petrified Springs 
-1660 Spanish Springs Peak fault 
-1685 Sand Springs fault 
-1690 Fairview fault 
-NV1 Coaldale fault 1 
-NV2 Coaldale fault 2 
-878 Grant Butte fault
-
-There is a representation for the 1349 Eastern Monitor Range fault and 2088ab Caballo fault NM in the Bird combined inversion model.
-
-The geodetic modelers were only given the Carson Range-Kings Canyon fault and not the lower weighted alternatives (1285 Carson Range fault, 1654 Kings Canyon fault zone, and 1652 Indian Hill fault). Likewise, they were not given the lower weight alternative locations for the Southern Whidbey Island fault and the Seattle fault, although it appears that the Zeng model does have alternatives for the SWIF. 
-
-The geodetic models retained the fixed dip from the 2008 version for the 601abcdefg Lost River fault and it appears that alternative dips were not run; however, the default dips (35/50/65°) were assigned to the geologic model.
-
-The Saddle Mountain fault was mistakenly assigned ID 575 in the 2008 version of the source model. The 562ab version in the geologic model is the same as in the two geodetic models. We developed an alternative geometry for Saddle Mountain fault and that low weight alternative was not given to the modelers.
-
-The 2330 Cheraw fault is in the Central and Eastern US fault files (e.g. _CEUScm*.in_ file in the [nshmp-haz-fortran/conf/CEUS/faults/](/usgs/nshmp-haz-fortran/tree/master/conf/CEUS/faults) directory).
-
-Finally, we get to the Wasatch and West Vally fault in the Salt Lake City area. The West Valley fault was inadvertently included in the geodetic model; the fault source was assigned a low probability of activity weight (0.25) in the 2008 model. However, after looking at the input files, the fault was given full weight (0.8) in the geologic model and 0.05 (0.5 * 0.1) total weight for each of the geodetic models. The geologic model contains 9 alternatives based on truncating the source at its downdip intersection with the Wasatch. (The geodetic model does not contain that complexity.) The Salt Lake City segment of the Wasatch actually includes three representations and 3 dip alternatives: 2351f Wasatch Flt SLC Pechmann (used for a cluster model and for a non cluster model), 2351f_alt3 Wasatch Fault SLC through Virginia St flt. (Answered by @haller-usgs on 8/24/15)
+**A:** See Issues [#28](../../issues/28), [#29](../../issues/29), [#30](../../issues/30), [#32](../../issues/32), [#34](../../issues/34), and [#40](../../issues/40).
 
 **Q:** Apart from normal faulting in which three different branches are considered based on dip value to address epistemic uncertainty, why are there a variety of weights (1.0, 0.5, 0.75, 0.0) for the other senses of slip in WUS fault input files (e.g. [2014WUSbird.char.in](/usgs/nshmp-haz-fortran/blob/master/conf/WUS/faults/2014WUSbird.char.in))?
 
