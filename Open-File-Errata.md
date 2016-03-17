@@ -19,7 +19,7 @@
 
 * p.51 (Figure 34):
     - 'earthquakes' instead of 'earthquakies' (3rd column).
-    - Smoothing weights should be 0.4 (nearest-neighbor) nd 0.6 (fixed-distance); terminology should be consistent with Figure 13.
+    - Smoothing weights should be 0.4 (nearest-neighbor) and 0.6 (fixed-distance); terminology should be consistent with Figure 13.
     - Truncated GR mMax should be 7.5.
 
 * p.54 (Figure 36): Figure caption should read: Maps showing incremental seismicity-rate grids from alternative smoothing methods. A, fixed-correlation-length smoothing method and B, adaptive-correlation-length smoothing method . Scale bar should be labeled 10^a-value.
