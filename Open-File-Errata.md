@@ -46,6 +46,8 @@
   ![](https://cloud.githubusercontent.com/assets/2379604/11312486/9bf7300a-8f93-11e5-9c5f-ce8e443af2f7.jpg)
   *PCMAC/NSHMP/FINAL_IP-052282Documentation/FinalFIGS fig65v2.ai*
 
+* Cascadia: Additional documentation explaining the subtleties of the Cascadia source model, its wieghts, and rates was prepared but was not included with the open-file report.
+
 ##### Ground Motion Models
 
 * p.169 (Table 19): 2014 weights listed for AB(03)Global, AB(03)Cascadia, Zhao et al(06), and BCHydro(12) are listed as 0.1667, 0.1667, 0.33, and 0.33, respectively. Input files (e.g. [CAdeep.2014.in](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/WUS/gridded/CAdeep.2014.in)) list the weights as 0.1665, 0.1665, 0.334, and 0.333, respectively.
