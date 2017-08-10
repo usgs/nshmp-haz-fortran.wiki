@@ -46,7 +46,7 @@
   ![](https://cloud.githubusercontent.com/assets/2379604/11312486/9bf7300a-8f93-11e5-9c5f-ce8e443af2f7.jpg)
   *PCMAC/NSHMP/FINAL_IP-052282Documentation/FinalFIGS fig65v2.ai*
 
-* Cascadia: Additional documentation explaining the Cascadia source model, its wieghts, and rates that was never published. These documents were the basis for the writeup of the Cascadia model in the 2014 NSHM open-file report, however, the subtleties of the model are not well articulated and users may find these supporting documents helpful:
+* Cascadia: Additional documentation explaining the Cascadia source model, its weights, and rates that was never published. These documents were the basis for the writeup of the Cascadia model in the 2014 NSHM open-file report, however, the subtleties of the model are not well articulated and users may find these supporting documents helpful:
   * [Summary of Cascadia Source Model Implementation.pdf](https://github.com/usgs/nshmp-haz-fortran/files/925871/Summary.of.Cascadia.Source.Model.Implementation.pdf)
   * [Spreadsheet attachment.xlsx](https://github.com/usgs/nshmp-haz-fortran/files/925872/Spreadsheet.attachment.xlsx)
   * [combine.sub2014_final.docx](https://github.com/usgs/nshmp-haz-fortran/files/925873/combine.sub2014_final.docx)
