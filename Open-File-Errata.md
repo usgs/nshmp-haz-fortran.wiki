@@ -26,6 +26,8 @@
 
 * p.55 (Figure 37): The intraslab discussion indicates 50/50 weight for each mMax branch. The implementations, however, assign 90/10 weight to mMax=7.5/8.0. This recently identified inconsistency is up for review in the 2018 update; see [nshm-cous-2014 #38](https://github.com/usgs/nshm-cous-2014/issues/38).
 
+* p.67: The full Wasatch floater is stated to be M7.4±0.2 but it's actually a 6.5 to 7.4 GR MFD.
+
 * p.68: For Model 1, the full-source magnitude value listed for the Salt Lake City segment of the Wasatch Fault source is Mw7.03+/-0.2. The Mw value in the input file [wasatch_slc.noclus.in](https://github.com/usgs/nshmp-haz-fortran/blob/master/conf/WUS/faults/wasatch_slc.noclu.in) is listed as Mw7.07+/-0.2. The input file is correct.
 
 * p.69, p.71, and p.73 (Figures 44, 45, and 47): Title for Figures 44c, 45c, and 47c should read 'C. 5-hertz spectral acceleration ratio', not 'C. 5-hertz spectral acclerationratio'.
